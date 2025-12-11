@@ -1,0 +1,99 @@
+.X-logo {
+    position: relative;
+    bottom: -250px;
+    right: -70px;
+}
+
+.hap {
+    font-size: 35px;
+}
+
+.Glogo {
+    background-image: url('google.png');
+    background-repeat: no-repeat;
+    background-size: 50px;
+    background-position: 40px center;
+}
+
+
+input::placeholder {
+    font-size: 15px;
+    color: rgb(18, 17, 17);
+    
+}
+.Alogo {
+    background-image: url('Apple.png');
+    background-repeat: no-repeat;
+    background-size: 50px;
+    background-position: 46px center;
+}
+.divider-container{
+    width:350px;
+    margin: auto;
+    position: relative;
+    left: -80px;
+    top: -30px;
+    opacity: 0.5;
+}
+.divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 30px;
+    color: lightgrey;
+
+}
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    border-bottom: 2px solid;
+}
+.divider:not(:empty)::before {
+    margin-right: 5px;
+}
+.divider:not(:empty)::after {
+    margin-left: 5px;;
+}
+.Create {
+    background-color: black;
+    color: white;
+    border-radius: 60px; width: 300px;
+    height: 40px; display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: -70px;
+}
+p.Terms {
+    position: relative;
+    top: -70px;
+    font-size: 13px;
+}
+.customer {
+    position: relative;
+    top: -70px;
+}
+.groklogo {
+    background-image: url('Grok.png');
+    background-repeat: no-repeat;
+    background-size: 25px;
+    background-position: 90px center;
+
+}
+.Right-Box {
+    position: relative;
+    bottom: -50px;
+    right: -50px;
+}
+.Big-Box {
+    display: flex;
+    gap: 200px;
+}
+.Customer {
+    position: relative;
+    top: -70px;
+}
+a:hover {
+    background-color: yellow;
+}
